@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Data lineage story: messy data in, governed lineage, trusted AI out">
+  <rect width="1200" height="675" fill="#D9B98A"/>
+  <text x="600" y="70" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="bold" fill="#2B2118" text-anchor="middle">DATA LINEAGE STORY</text>
+
+  <!-- Panel 1 -->
+  <rect x="40" y="110" width="350" height="440" rx="16" fill="#EFD9B4"/>
+  <rect x="40" y="110" width="350" height="56" rx="16" fill="#C96F2E"/>
+  <text x="215" y="147" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#2B2118" text-anchor="middle">MESSY DATA IN</text>
+  <g fill="#8A8F94">
+    <rect x="90" y="210" width="70" height="50" rx="8" transform="rotate(-8 125 235)"/>
+    <rect x="190" y="190" width="70" height="50" rx="8" transform="rotate(6 225 215)"/>
+    <rect x="280" y="230" width="70" height="50" rx="8" transform="rotate(-5 315 255)"/>
+    <rect x="120" y="300" width="70" height="50" rx="8" transform="rotate(10 155 325)"/>
+    <rect x="230" y="300" width="70" height="50" rx="8" transform="rotate(-12 265 325)"/>
+    <rect x="160" y="390" width="70" height="50" rx="8" transform="rotate(4 195 415)"/>
+    <rect x="270" y="390" width="70" height="50" rx="8" transform="rotate(-7 305 415)"/>
+  </g>
+  <g stroke="#5A5A5A" stroke-width="3" fill="none">
+    <path d="M120 235 Q 215 180 320 255"/>
+    <path d="M100 320 Q 215 380 340 310"/>
+    <path d="M160 410 Q 230 350 320 420"/>
+    <path d="M200 200 Q 260 300 180 430"/>
+  </g>
+  <text x="215" y="500" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#2B2118" text-anchor="middle">Fragmented, Unclear, Errors</text>
+
+  <!-- Arrow 1 -->
+  <text x="408" y="340" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="bold" fill="#C96F2E" text-anchor="middle">&#8250;</text>
+
+  <!-- Panel 2 -->
+  <rect x="425" y="110" width="350" height="440" rx="16" fill="#EFD9B4"/>
+  <rect x="425" y="110" width="350" height="56" rx="16" fill="#C96F2E"/>
+  <text x="600" y="147" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#2B2118" text-anchor="middle">GOVERNED LINEAGE</text>
+  <g stroke="#C96F2E" stroke-width="4">
+    <line x1="530" y1="225" x2="670" y2="225"/>
+    <line x1="530" y1="315" x2="670" y2="315"/>
+    <line x1="530" y1="405" x2="670" y2="405"/>
+    <line x1="530" y1="225" x2="530" y2="405"/>
+    <line x1="600" y1="225" x2="600" y2="405"/>
+    <line x1="670" y1="225" x2="670" y2="405"/>
+  </g>
+  <g fill="#8A8F94">
+    <rect x="495" y="200" width="70" height="50" rx="8"/>
+    <rect x="565" y="200" width="70" height="50" rx="8"/>
+    <rect x="635" y="200" width="70" height="50" rx="8"/>
+    <rect x="495" y="290" width="70" height="50" rx="8"/>
+    <rect x="565" y="290" width="70" height="50" rx="8"/>
+    <rect x="635" y="290" width="70" height="50" rx="8"/>
+    <rect x="495" y="380" width="70" height="50" rx="8"/>
+    <rect x="565" y="380" width="70" height="50" rx="8"/>
+    <rect x="635" y="380" width="70" height="50" rx="8"/>
+  </g>
+  <text x="600" y="480" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#2B2118" text-anchor="middle">&#10003; Validated &#160; &#10003; Catalogued &#160; &#10003; Approved</text>
+  <text x="600" y="515" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#2B2118" text-anchor="middle">Organised, Tracked, Controlled</text>
+
+  <!-- Arrow 2 -->
+  <text x="793" y="340" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="bold" fill="#C96F2E" text-anchor="middle">&#8250;</text>
+
+  <!-- Panel 3 -->
+  <rect x="810" y="110" width="350" height="440" rx="16" fill="#EFD9B4"/>
+  <rect x="810" y="110" width="350" height="56" rx="16" fill="#C96F2E"/>
+  <text x="985" y="147" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#2B2118" text-anchor="middle">TRUSTED AI OUT</text>
+  <rect x="860" y="200" width="250" height="280" rx="12" fill="#FFFFFF"/>
+  <circle cx="985" cy="280" r="42" fill="#C96F2E"/>
+  <text x="985" y="296" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="#FFFFFF" text-anchor="middle">&#10003;</text>
+  <text x="985" y="370" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#2B2118" text-anchor="middle">AI MODEL REPORT</text>
+  <text x="985" y="415" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#2B2118" text-anchor="middle">Approved, Ready to use</text>
+  <text x="985" y="500" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#2B2118" text-anchor="middle">Reliable, Checked, Ready</text>
+
+  <text x="600" y="620" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#2B2118" text-anchor="middle">From chaos to clarity, dependable AI.</text>
+</svg>
