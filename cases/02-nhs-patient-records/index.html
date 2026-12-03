@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case 2. NHS patient records under attack. Ola S.</title>
+<meta name="description" content="An interactive data governance case study. The Synnovis ransomware attack of June 2024 and what it teaches about patient records. Independent case study. Not affiliated with the NHS.">
+<style>
+  :root{
+    --camel:#D9B98A;
+    --panel:#EFD9B4;
+    --orange:#C96F2E;
+    --ink:#2B2118;
+    --nhs:#005EB8;
+    --white:#FFFDF8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--camel);
+    color:var(--ink);
+    font-family:Frutiger, Arial, Helvetica, sans-serif;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding:24px 16px 32px;
+  }
+  .wrap{width:100%;max-width:780px}
+  .tag{
+    display:inline-block;
+    background:var(--nhs);
+    color:#fff;
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    padding:6px 12px;
+    border-radius:4px;
+    margin-bottom:16px;
+  }
+  .card{
+    background:var(--panel);
+    border-radius:16px;
+    padding:40px 36px 32px;
+    min-height:420px;
+    display:none;
+    box-shadow:0 10px 30px rgba(43,33,24,.18);
+  }
+  .card.active{display:block;animation:fade .35s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .card h1{font-size:40px;line-height:1.1;margin-bottom:14px}
+  .card h2{font-size:30px;line-height:1.15;margin-bottom:14px}
+  .card h2 .accent{color:var(--orange)}
+  .card p{font-size:19px;line-height:1.55;margin-bottom:12px}
+  .card p.lead{font-size:22px}
+  .card .small{font-size:15px;opacity:.85}
+  .rule{width:56px;height:5px;background:var(--orange);border-radius:3px;margin:0 0 18px}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}
+  .stat{background:var(--white);border-radius:12px;padding:18px}
+  .stat .num{font-size:34px;font-weight:800;color:var(--orange);line-height:1.05}
+  .stat .num.blue{color:var(--nhs)}
+  .stat .lbl{font-size:15px;line-height:1.4;margin-top:6px}
+  .check{list-style:none;margin-top:6px}
+  .check li{font-size:19px;line-height:1.5;padding-left:30px;position:relative;margin-bottom:8px}
+  .check li::before{content:"\2713";position:absolute;left:0;color:var(--orange);font-weight:800}
+  .nav{display:flex;align-items:center;justify-content:space-between;margin-top:20px;gap:12px}
+  .nav button{
+    background:var(--orange);
+    color:#fff;
+    border:0;
+    border-radius:999px;
+    padding:12px 22px;
+    font-size:16px;
+    font-weight:700;
+    cursor:pointer;
+  }
+  .nav button:disabled{opacity:.35;cursor:default}
+  .nav button.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+  .dots{display:flex;gap:8px}
+  .dots button{
+    width:12px;height:12px;border-radius:50%;
+    padding:0;border:2px solid var(--ink);
+    background:transparent;cursor:pointer;
+  }
+  .dots button.on{background:var(--ink)}
+  .count{font-size:14px;text-align:center;margin-top:12px;opacity:.8}
+  .links{margin-top:18px;font-size:16px;line-height:1.7}
+  .links a{color:var(--nhs);font-weight:700}
+  .sources{font-size:14px;line-height:1.6;margin-top:16px}
+  .sources a{color:var(--nhs)}
+  footer{margin-top:22px;font-size:13px;text-align:center;opacity:.8;max-width:780px;line-height:1.5}
+  @media (max-width:560px){
+    .card{padding:28px 22px;min-height:460px}
+    .card h1{font-size:32px}
+    .card h2{font-size:25px}
+    .card p,.check li{font-size:17px}
+    .stats{grid-template-columns:1fr}
+    .stat .num{font-size:30px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="tag">NHS &middot; Patient records</span>
+
+  <section class="card active" data-panel="1">
+    <h1>NHS patient records under attack.</h1>
+    <div class="rule"></div>
+    <p class="lead">One ransomware attack. One pathology lab. Thousands of cancelled appointments.</p>
+    <p>And a lesson every small team can use.</p>
+    <p class="small">Case 2 of 6. A data governance story by Ola S.</p>
+    <p class="small">Independent case study. Not affiliated with the NHS.</p>
+  </section>
+
+  <section class="card" data-panel="2">
+    <h2>The kitchen test</h2>
+    <div class="rule"></div>
+    <p>Data governance is pantry management.</p>
+    <p>Ingredient standards and prep rules.</p>
+    <p>A patient record is the recipe card for a person.</p>
+    <p>It shows what was tested. What was found. What was decided.</p>
+    <p>When the record is lost, care stops.</p>
+    <p><strong>A kitchen with no recipe cards cannot serve a single dish.</strong></p>
+  </section>
+
+  <section class="card" data-panel="3">
+    <h2>3 June 2024. <span class="accent">The lab goes dark.</span></h2>
+    <div class="rule"></div>
+    <p>Synnovis runs blood testing for NHS hospitals and GP services in south-east London.</p>
+    <p>A ransomware attack hits. Almost all of its IT systems go down.</p>
+    <p>Blood testing collapses.</p>
+    <p>Hospitals cannot cross-match blood for transfusions.</p>
+    <p>Operations are postponed. Clinics are cancelled. Patients wait.</p>
+  </section>
+
+  <section class="card" data-panel="4">
+    <h2>The loss, in numbers</h2>
+    <div class="rule"></div>
+    <div class="stats">
+      <div class="stat"><div class="num">11,862</div><div class="lbl">Appointments and procedures postponed. 10,152 outpatient appointments and 1,710 elective procedures.</div></div>
+      <div class="stat"><div class="num">1</div><div class="lbl">Patient death. A long wait for a blood test result was one of a number of contributing factors.</div></div>
+      <div class="stat"><div class="num">&pound;32.7m</div><div class="lbl">Estimated financial impact on Synnovis itself.</div></div>
+      <div class="stat"><div class="num blue">35,307</div><div class="lbl">Verified individuals and records affected at two trusts alone. No verified overall total has been published.</div></div>
+    </div>
+  </section>
+
+  <section class="card" data-panel="5">
+    <h2>20 June 2024. <span class="accent">The data appears online.</span></h2>
+    <div class="rule"></div>
+    <p>The attackers publish stolen data. About 400GB.</p>
+    <p>Reported to include patient names, NHS numbers, dates of birth and descriptions of blood tests.</p>
+    <p>The data came from an administrative working drive. Not the main laboratory database.</p>
+    <p>The working drive held copies with no clear catalogue.</p>
+    <p><strong>Nobody could say quickly whose data was in it.</strong></p>
+  </section>
+
+  <section class="card" data-panel="6">
+    <h2>The fix</h2>
+    <div class="rule"></div>
+    <ul class="check">
+      <li>No ransom was paid.</li>
+      <li>A court injunction stopped further use of the stolen data.</li>
+      <li>Every service was restored by December 2024.</li>
+      <li>It took about 17 months to work out whose data had been stolen.</li>
+    </ul>
+    <p>The data was unstructured, incomplete and fragmented. That is why the review took so long.</p>
+    <p>In May 2025 NHS England published a Cyber Security Charter for suppliers. Patch your systems. Use multi-factor authentication. Keep immutable backups. Test your recovery plan.</p>
+  </section>
+
+  <section class="card" data-panel="7">
+    <h2>The lesson</h2>
+    <div class="rule"></div>
+    <p>If the records had been catalogued, classified and owned, the review would have been faster.</p>
+    <p>Pantry management is not paperwork for its own sake.</p>
+    <p>It is knowing what you hold, where it sits and who owns it, before the day you need to prove it.</p>
+    <p><strong>A record you cannot find is a record you cannot protect. A record you cannot protect is a risk you cannot price.</strong></p>
+  </section>
+
+  <section class="card" data-panel="8">
+    <h2>What I bring to this</h2>
+    <div class="rule"></div>
+    <p>I migrated 78,000 records with 95% adoption. Data completeness rose by 30%. Data accuracy rose by 38%. Audit pass rates stayed above 95% at Islington Council.</p>
+    <p>I run a &pound;38M plus capital portfolio at TfL. I assessed an Appian AI tool for hallucination and data leakage risks. I stopped an automated data cleansing pipeline over a UK GDPR PII risk.</p>
+    <p>Clean the ingredients first. Write the recipe down. Check the dish before it leaves the kitchen.</p>
+    <div class="links">
+      <a href="README.md">Read the full case on GitHub</a><br>
+      <a href="../01-ai-lineage/README.md">Case 1. AI lineage on demand</a><br>
+      <a href="https://www.linkedin.com/in/ola-s-5129bb379/">Connect with Ola S. on LinkedIn</a>
+    </div>
+    <p class="sources">Sources: NHS England, UK Parliament, Digital Health, Computer Weekly, Bedfordshire Hospitals NHS Foundation Trust, TEISS, Infosecurity Magazine, Information Commissioner&rsquo;s Office. Full source list with dates is in the <a href="README.md">README</a>.</p>
+  </section>
+
+  <div class="nav">
+    <button id="prevBtn" class="ghost" type="button">&larr; Back</button>
+    <div class="dots" id="dots" role="tablist" aria-label="Panels"></div>
+    <button id="nextBtn" type="button">Next &rarr;</button>
+  </div>
+  <p class="count" id="count">Panel 1 of 8</p>
+</div>
+
+<footer>
+  Independent case study by Ola S. Not affiliated with the NHS. The NHS name is used only to describe the subject of the case. Figures are from the published sources listed in the README.
+</footer>
+
+<script>
+(function(){
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var dotsBox = document.getElementById('dots');
+  var prevBtn = document.getElementById('prevBtn');
+  var nextBtn = document.getElementById('nextBtn');
+  var count = document.getElementById('count');
+  var current = 0;
+
+  cards.forEach(function(_, i){
+    var d = document.createElement('button');
+    d.type = 'button';
+    d.setAttribute('aria-label', 'Go to panel ' + (i + 1));
+    d.addEventListener('click', function(){ show(i); });
+    dotsBox.appendChild(d);
+  });
+  var dots = Array.prototype.slice.call(dotsBox.children);
+
+  function show(i){
+    current = Math.max(0, Math.min(cards.length - 1, i));
+    cards.forEach(function(c, j){ c.classList.toggle('active', j === current); });
+    dots.forEach(function(d, j){ d.classList.toggle('on', j === current); });
+    prevBtn.disabled = current === 0;
+    nextBtn.textContent = current === cards.length - 1 ? 'Start again' : 'Next \u2192';
+    count.textContent = 'Panel ' + (current + 1) + ' of ' + cards.length;
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  }
+
+  prevBtn.addEventListener('click', function(){ show(current - 1); });
+  nextBtn.addEventListener('click', function(){
+    if (current === cards.length - 1) { show(0); } else { show(current + 1); }
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'ArrowRight') { nextBtn.click(); }
+    if (e.key === 'ArrowLeft') { prevBtn.click(); }
+  });
+
+  show(0);
+})();
+</script>
+</body>
+</html>
