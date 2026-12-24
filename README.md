@@ -19,6 +19,12 @@ Data governance is pantry management. It is ingredient standards and prep rules.
 - Week 5. Return on data governance. Coming soon.
 - Week 6. Christmas order gone wrong. Coming soon.
 
+## Privacy and AI governance projects
+
+Ten practical project placeholders for small teams. Privacy notice rewrite. Data mapping. Mock DSAR response. PIA and DPIA template. Vendor privacy review. AI inventory. AI impact assessment. Incident response playbook. Cookie audit. Privacy gap analysis. [Browse the projects](projects/privacy-ai-governance/README.md)
+
+Visitor extra. [View a visual map of this repository on GitDiagram](https://gitdiagram.com/boshmelly/Data-Portfolio). GitDiagram is a third party AI service. The README and project pages stay the source of truth.
+
 ## My record
 
 I migrated 78,000 records with 95% adoption. Data completeness rose by 30%. Data accuracy rose by 38%. Audit pass rates stayed above 95% at Islington Council. I run a £38M plus capital portfolio at TfL. I assessed an Appian AI tool for hallucination and data leakage risks. I stopped an automated data cleansing pipeline over a UK GDPR PII risk.
