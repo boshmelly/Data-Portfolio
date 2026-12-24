@@ -23,6 +23,8 @@ Data governance is pantry management. It is ingredient standards and prep rules.
 
 Ten practical project placeholders for small teams. Privacy notice rewrite. Data mapping. Mock DSAR response. PIA and DPIA template. Vendor privacy review. AI inventory. AI impact assessment. Incident response playbook. Cookie audit. Privacy gap analysis. [Browse the projects](projects/privacy-ai-governance/README.md)
 
+Visual cards. [Open the shareable visual cards page](https://boshmelly.github.io/Data-Portfolio/). One card per project. Full detail behind every card. This is the link to share on LinkedIn.
+
 Visitor extra. [View a visual map of this repository on GitDiagram](https://gitdiagram.com/boshmelly/Data-Portfolio). GitDiagram is a third party AI service. The README and project pages stay the source of truth.
 
 ## My record

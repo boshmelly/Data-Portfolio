@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy and AI Governance Projects. Ola S.</title>
+<meta name="description" content="Ten practical privacy and AI governance projects for small teams. Visual story cards first. Full detail behind every card.">
+<meta property="og:title" content="Privacy and AI Governance Projects. Ola S.">
+<meta property="og:description" content="Ten practical projects for small teams that need privacy and AI control they can run. Cards first. Detail behind every card.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://boshmelly.github.io/Data-Portfolio/">
+<style>
+:root{--ink:#101826;--muted:#4b5870;--bg:#f4f6fa;--card:#ffffff;--line:#dbe2ee;--accent:#0b7285}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+header{background:linear-gradient(135deg,#0b1f3a,#0b7285);color:#fff;padding:56px 20px 44px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header .wrap{padding:0}
+.eyebrow{letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;opacity:.85;margin:0 0 10px}
+h1{font-size:clamp(1.9rem,5vw,3rem);line-height:1.12;margin:0 0 14px}
+.lede{font-size:1.12rem;max-width:640px;margin:0 0 18px}
+.meta{opacity:.9;font-size:.95rem;margin:0}
+section{padding:40px 0 8px}
+h2{font-size:1.5rem;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 20px;max-width:680px}
+.carousel-bar{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.nav-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:1.2rem;cursor:pointer;color:var(--ink)}
+.nav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.counter{font-variant-numeric:tabular-nums;color:var(--muted);font-weight:600}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 22px;scrollbar-width:thin}
+.card{scroll-snap-align:start;flex:0 0 min(340px,86vw);background:var(--card);border:1px solid var(--line);border-top:6px solid hsl(var(--h) 65% 42%);border-radius:16px;padding:22px;box-shadow:0 8px 24px rgba(16,24,38,.07);display:flex;flex-direction:column}
+.card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.num{font-weight:700;color:hsl(var(--h) 65% 36%);font-variant-numeric:tabular-nums}
+.tag{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:hsl(var(--h) 80% 92%);color:hsl(var(--h) 65% 30%);padding:4px 10px;border-radius:999px}
+.icon{width:44px;height:44px;color:hsl(var(--h) 65% 40%);margin-bottom:12px}
+.card h3{margin:0 0 8px;font-size:1.28rem;line-height:1.25}
+.hook{font-weight:600;margin:0 0 10px}
+.story{color:var(--muted);margin:0 0 18px;flex:1}
+.detail-btn{align-self:flex-start;background:hsl(var(--h) 65% 38%);color:#fff;border:0;border-radius:10px;padding:11px 18px;font-size:.98rem;font-weight:600;cursor:pointer}
+.detail-btn:hover{background:hsl(var(--h) 65% 30%)}
+.dots{display:flex;gap:7px;justify-content:center;padding-bottom:6px}
+.dot{width:9px;height:9px;border-radius:50%;background:#c3cede;border:0;padding:0;cursor:pointer}
+.dot.on{background:var(--accent)}
+.panel{background:#fff;border:1px solid var(--line);border-left:6px solid hsl(var(--h) 65% 42%);border-radius:12px;margin-bottom:12px}
+.panel summary{cursor:pointer;padding:16px 18px;font-weight:700;font-size:1.05rem;list-style:none}
+.panel summary::-webkit-details-marker{display:none}
+.pnum{color:hsl(var(--h) 65% 36%);margin-right:8px;font-variant-numeric:tabular-nums}
+.ptag{float:right;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.panel-body{padding:0 18px 16px;color:var(--muted)}
+.panel-body strong{color:var(--ink)}
+a{color:var(--accent)}
+.snapshot{background:#0d1526;border-radius:16px;padding:14px;box-shadow:0 14px 34px rgba(16,24,38,.22)}
+.snapshot-bar{display:flex;gap:7px;padding:4px 6px 12px}
+.snapshot-bar span{width:12px;height:12px;border-radius:50%}
+.snapshot-inner{background:#fff;border-radius:10px;overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.93rem;min-width:640px}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#eef2f8;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+tr:last-child td{border-bottom:0}
+.note{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;color:var(--muted)}
+.note strong{color:var(--ink)}
+footer{padding:44px 0 56px;color:var(--muted);font-size:.95rem}
+@media (max-width:560px){.ptag{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="eyebrow">Data Portfolio. Ola S.</p>
+    <h1>Privacy and AI control small teams can run.</h1>
+    <p class="lede">Ten practical projects. Each card tells the story in seconds. The full detail sits behind every card. Nothing here claims work that was not done.</p>
+    <p class="meta">Placeholder means planned. Sample or mock means fictional worked example. Real experience is labelled where it is hands-on.</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>The story cards</h2>
+    <p class="sub">Swipe or use the arrows. One project per card. Tap View the detail to open the full panel below.</p>
+    <div class="carousel-bar">
+      <button class="nav-btn" id="prev" aria-label="Previous card">&#8249;</button>
+      <button class="nav-btn" id="next" aria-label="Next card">&#8250;</button>
+      <span class="counter" id="counter">1 / 10</span>
+    </div>
+    <div class="track" id="track">
+      <article class="card" style="--h:174" aria-label="Project 1 of 10. Privacy Notice Rewrite">
+        <div class="card-top"><span class="num">01 / 10</span><span class="tag">Transparency</span></div>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+        <h3>Privacy Notice Rewrite</h3>
+        <p class="hook">A privacy notice people can actually read.</p>
+        <p class="story">Most notices are written to protect the writer. This one is written for the reader. Plain English. Clear rights. A contact route that works.</p>
+        <button class="detail-btn" data-open="detail-1">View the detail</button>
+      </article>
+      <article class="card" style="--h:210" aria-label="Project 2 of 10. Data Mapping Exercise">
+        <div class="card-top"><span class="num">02 / 10</span><span class="tag">Foundation</span></div>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19V5m0 14h14M9 15l3-4 3 2 4-6"/></svg>
+        <h3>Data Mapping Exercise</h3>
+        <p class="hook">Where personal data enters, moves, rests and leaves.</p>
+        <p class="story">You cannot protect what you cannot see. This map follows the data. Every stop gets an owner. Every owner gets a retention rule.</p>
+        <button class="detail-btn" data-open="detail-2">View the detail</button>
+      </article>
+      <article class="card" style="--h:262" aria-label="Project 3 of 10. Mock DSAR Response">
+        <div class="card-top"><span class="num">03 / 10</span><span class="tag">Rights</span></div>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"/></svg>
+        <h3>Mock DSAR Response</h3>
+        <p class="hook">A subject access request handled without panic.</p>
+        <p class="story">The clock starts when the request lands. Search. Collate. Redact. Escalate the hard calls. Reply on time with evidence behind every decision.</p>
+        <button class="detail-btn" data-open="detail-3">View the detail</button>
+      </article>
+      <article class="card" style="--h:24" aria-label="Project 4 of 10. PIA and DPIA Template">
+        <div class="card-top"><span class="num">04 / 10</span><span class="tag">Risk</span></div>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg>
+        <h3>PIA and DPIA Template</h3>
+        <p class="hook">A proportionate assessment before a risky change goes live.</p>
+        <p class="story">Risky change does not need a 60 page form. It needs the right questions early. Necessity. Proportionality. Mitigations. A named sign off.</p>
+        <button class="detail-btn" data-open="detail-4">View the detail</button>
+      </article>
+      <article class="card" style="--h:150" aria-label="Project 5 of 10. Vendor Privacy Review">
+        <div class="card-top"><span class="num">05 / 10</span><span class="tag">Suppliers</span></div>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 7v13h16V7M9 7V4h6v3"/></svg>
+        <h3>Vendor Privacy Review</h3>
+        <p class="hook">Check the processor before the contract signs you.</p>
+        <p class="story">Your supplier holds your customers&#x27; data. Their breach becomes your headline. This review checks the processor before the ink dries.</p>
+        <button class="detail-btn" data-open="detail-5">View the detail</button>
+      </article>
+      <article class="card" style="--h:190" aria-label="Project 6 of 10. AI Inventory Spreadsheet">
+        <div class="card-top"><span class="num">06 / 10</span><span class="tag">AI control</span></div>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h16M9 5v14M15 5v14"/></svg>
+        <h3>AI Inventory Spreadsheet</h3>
+        <p class="hook">Know every AI tool in use before it becomes shadow AI.</p>
+        <p class="story">Staff adopt AI faster than policy moves. This inventory names every tool. Owner. Purpose. Data used. Human oversight. Review date.</p>
+        <button class="detail-btn" data-open="detail-6">View the detail</button>
+      </article>
+      <article class="card" style="--h:330" aria-label="Project 7 of 10. AI Impact Assessment">
+        <div class="card-top"><span class="num">07 / 10</span><span class="tag">AI control</span></div>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M5 8l7-4 7 4M5 8v6a3.5 3.5 0 007 0V8M12 8v6a3.5 3.5 0 007 0V8"/></svg>
+        <h3>AI Impact Assessment</h3>
+        <p class="hook">Test benefit, harm and accountability before deployment.</p>
+        <p class="story">AI promises speed. This assessment asks who could be harmed. Bias. Accuracy. Human control. Stop rules agreed before go live.</p>
+        <button class="detail-btn" data-open="detail-7">View the detail</button>
+      </article>
+      <article class="card" style="--h:0" aria-label="Project 8 of 10. Incident Response Playbook">
+        <div class="card-top"><span class="num">08 / 10</span><span class="tag">Incidents</span></div>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M18 6l-2 2M8 16l-2 2"/></svg>
+        <h3>Incident Response Playbook</h3>
+        <p class="hook">The first hours of an incident, owned and evidenced.</p>
+        <p class="story">Incidents punish improvisation. This playbook owns the first hours. Triage. Containment. Evidence log. Notification decision recorded, not guessed.</p>
+        <button class="detail-btn" data-open="detail-8">View the detail</button>
+      </article>
+      <article class="card" style="--h:45" aria-label="Project 9 of 10. Cookie Audit">
+        <div class="card-top"><span class="num">09 / 10</span><span class="tag">Transparency</span></div>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12a7 7 0 1014 0 7 7 0 00-14 0zM9 10h.01M14 9h.01M11 15h.01"/></svg>
+        <h3>Cookie Audit</h3>
+        <p class="hook">Consent that matches what the website actually does.</p>
+        <p class="story">The banner says one thing. The trackers do another. This audit lines them up. Inventory. Purpose. Consent state. A fix list with owners.</p>
+        <button class="detail-btn" data-open="detail-9">View the detail</button>
+      </article>
+      <article class="card" style="--h:120" aria-label="Project 10 of 10. Privacy Gap Analysis">
+        <div class="card-top"><span class="num">10 / 10</span><span class="tag">Improvement</span></div>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>
+        <h3>Privacy Gap Analysis</h3>
+        <p class="hook">Find the gaps. Rank them. Fix the risky ones first.</p>
+        <p class="story">Not every gap is equal. This analysis ranks by risk. Evidence. Owner. Due date. Proof of closure. The risky ones move first.</p>
+        <button class="detail-btn" data-open="detail-10">View the detail</button>
+      </article>
+    </div>
+    <div class="dots" id="dots"></div>
+  </div>
+</section>
+
+<section id="detail">
+  <div class="wrap">
+    <h2>The detail behind every card</h2>
+    <p class="sub">What will be built. How it will be judged. The truth boundary. A link to the full project page on GitHub.</p>
+
+      <details class="panel" id="detail-1" style="--h:174">
+        <summary><span class="pnum">01</span> Privacy Notice Rewrite <span class="ptag">Transparency</span></summary>
+        <div class="panel-body">
+          <p><strong>What will be built.</strong> Plain English structure, lawful basis, retention, rights route and contact route.</p>
+          <p><strong>How it will be judged.</strong> A manager can explain the decision in plain English. Every action has a named owner and a due date. Evidence sits with the decision, not scattered across inboxes. Limits are stated plainly. No inflated claim.</p>
+          <p><strong>Truth boundary.</strong> Placeholder. Sample exercise. Not a live client notice. Fictional examples are labelled fictional. Real experience is only claimed where it is hands-on and evidenced.</p>
+          <p><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/01-privacy-notice-rewrite">Read the full project page on GitHub</a></p>
+        </div>
+      </details>
+      <details class="panel" id="detail-2" style="--h:210">
+        <summary><span class="pnum">02</span> Data Mapping Exercise <span class="ptag">Foundation</span></summary>
+        <div class="panel-body">
+          <p><strong>What will be built.</strong> Data map, owner, lawful basis, retention and transfer notes.</p>
+          <p><strong>How it will be judged.</strong> A manager can explain the decision in plain English. Every action has a named owner and a due date. Evidence sits with the decision, not scattered across inboxes. Limits are stated plainly. No inflated claim.</p>
+          <p><strong>Truth boundary.</strong> Placeholder. Planned worked example using fictional records. Fictional examples are labelled fictional. Real experience is only claimed where it is hands-on and evidenced.</p>
+          <p><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/02-data-mapping-exercise">Read the full project page on GitHub</a></p>
+        </div>
+      </details>
+      <details class="panel" id="detail-3" style="--h:262">
+        <summary><span class="pnum">03</span> Mock DSAR Response <span class="ptag">Rights</span></summary>
+        <div class="panel-body">
+          <p><strong>What will be built.</strong> Search log, redaction decisions, exemption escalation points and response letter.</p>
+          <p><strong>How it will be judged.</strong> A manager can explain the decision in plain English. Every action has a named owner and a due date. Evidence sits with the decision, not scattered across inboxes. Limits are stated plainly. No inflated claim.</p>
+          <p><strong>Truth boundary.</strong> Placeholder. Mock case. Builds on hands-on SAR collation and redaction experience. Fictional examples are labelled fictional. Real experience is only claimed where it is hands-on and evidenced.</p>
+          <p><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/03-mock-dsar-response">Read the full project page on GitHub</a></p>
+        </div>
+      </details>
+      <details class="panel" id="detail-4" style="--h:24">
+        <summary><span class="pnum">04</span> PIA and DPIA Template <span class="ptag">Risk</span></summary>
+        <div class="panel-body">
+          <p><strong>What will be built.</strong> Screening questions, necessity, proportionality, risks, mitigations and sign off.</p>
+          <p><strong>How it will be judged.</strong> A manager can explain the decision in plain English. Every action has a named owner and a due date. Evidence sits with the decision, not scattered across inboxes. Limits are stated plainly. No inflated claim.</p>
+          <p><strong>Truth boundary.</strong> Placeholder. Template and worked example. DPIA support framing only. Fictional examples are labelled fictional. Real experience is only claimed where it is hands-on and evidenced.</p>
+          <p><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/04-pia-dpia-template">Read the full project page on GitHub</a></p>
+        </div>
+      </details>
+      <details class="panel" id="detail-5" style="--h:150">
+        <summary><span class="pnum">05</span> Vendor Privacy Review <span class="ptag">Suppliers</span></summary>
+        <div class="panel-body">
+          <p><strong>What will be built.</strong> Processor role, sub processors, transfers, security evidence and contract clauses.</p>
+          <p><strong>How it will be judged.</strong> A manager can explain the decision in plain English. Every action has a named owner and a due date. Evidence sits with the decision, not scattered across inboxes. Limits are stated plainly. No inflated claim.</p>
+          <p><strong>Truth boundary.</strong> Placeholder. Planned review using a fictional supplier. Fictional examples are labelled fictional. Real experience is only claimed where it is hands-on and evidenced.</p>
+          <p><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/05-vendor-privacy-review">Read the full project page on GitHub</a></p>
+        </div>
+      </details>
+      <details class="panel" id="detail-6" style="--h:190">
+        <summary><span class="pnum">06</span> AI Inventory Spreadsheet <span class="ptag">AI control</span></summary>
+        <div class="panel-body">
+          <p><strong>What will be built.</strong> Owner, purpose, data used, human oversight, vendor and review date.</p>
+          <p><strong>How it will be judged.</strong> A manager can explain the decision in plain English. Every action has a named owner and a due date. Evidence sits with the decision, not scattered across inboxes. Limits are stated plainly. No inflated claim.</p>
+          <p><strong>Truth boundary.</strong> Placeholder. Planned inventory template with fictional entries. Fictional examples are labelled fictional. Real experience is only claimed where it is hands-on and evidenced.</p>
+          <p><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/06-ai-inventory-spreadsheet">Read the full project page on GitHub</a></p>
+        </div>
+      </details>
+      <details class="panel" id="detail-7" style="--h:330">
+        <summary><span class="pnum">07</span> AI Impact Assessment <span class="ptag">AI control</span></summary>
+        <div class="panel-body">
+          <p><strong>What will be built.</strong> Use case, affected people, bias and accuracy checks, human control and stop rules.</p>
+          <p><strong>How it will be judged.</strong> A manager can explain the decision in plain English. Every action has a named owner and a due date. Evidence sits with the decision, not scattered across inboxes. Limits are stated plainly. No inflated claim.</p>
+          <p><strong>Truth boundary.</strong> Placeholder. Planned assessment template. No AI governance certification is claimed. Fictional examples are labelled fictional. Real experience is only claimed where it is hands-on and evidenced.</p>
+          <p><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/07-ai-impact-assessment">Read the full project page on GitHub</a></p>
+        </div>
+      </details>
+      <details class="panel" id="detail-8" style="--h:0">
+        <summary><span class="pnum">08</span> Incident Response Playbook <span class="ptag">Incidents</span></summary>
+        <div class="panel-body">
+          <p><strong>What will be built.</strong> Triage, containment, evidence log, decision record and notification assessment.</p>
+          <p><strong>How it will be judged.</strong> A manager can explain the decision in plain English. Every action has a named owner and a due date. Evidence sits with the decision, not scattered across inboxes. Limits are stated plainly. No inflated claim.</p>
+          <p><strong>Truth boundary.</strong> Placeholder. Playbook exercise. Not presented as hands-on breach handling. Fictional examples are labelled fictional. Real experience is only claimed where it is hands-on and evidenced.</p>
+          <p><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/08-incident-response-playbook">Read the full project page on GitHub</a></p>
+        </div>
+      </details>
+      <details class="panel" id="detail-9" style="--h:45">
+        <summary><span class="pnum">09</span> Cookie Audit <span class="ptag">Transparency</span></summary>
+        <div class="panel-body">
+          <p><strong>What will be built.</strong> Cookie inventory, purpose, consent state, retention and fix list.</p>
+          <p><strong>How it will be judged.</strong> A manager can explain the decision in plain English. Every action has a named owner and a due date. Evidence sits with the decision, not scattered across inboxes. Limits are stated plainly. No inflated claim.</p>
+          <p><strong>Truth boundary.</strong> Placeholder. Sample audit method using fictional findings. Fictional examples are labelled fictional. Real experience is only claimed where it is hands-on and evidenced.</p>
+          <p><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/09-cookie-audit">Read the full project page on GitHub</a></p>
+        </div>
+      </details>
+      <details class="panel" id="detail-10" style="--h:120">
+        <summary><span class="pnum">10</span> Privacy Gap Analysis <span class="ptag">Improvement</span></summary>
+        <div class="panel-body">
+          <p><strong>What will be built.</strong> Evidence, risk rating, owner, due date and proof of closure.</p>
+          <p><strong>How it will be judged.</strong> A manager can explain the decision in plain English. Every action has a named owner and a due date. Evidence sits with the decision, not scattered across inboxes. Limits are stated plainly. No inflated claim.</p>
+          <p><strong>Truth boundary.</strong> Placeholder. Planned gap analysis framework. Fictional examples are labelled fictional. Real experience is only claimed where it is hands-on and evidenced.</p>
+          <p><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/10-privacy-gap-analysis">Read the full project page on GitHub</a></p>
+        </div>
+      </details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>The full index at a glance</h2>
+    <p class="sub">All ten sub topics on one screen. This is the detailed index the cards summarise.</p>
+    <div class="snapshot" role="img" aria-label="Snapshot of the detailed project index listing all ten projects with tag, status and summary">
+      <div class="snapshot-bar"><span style="background:#ff5f57"></span><span style="background:#febc2e"></span><span style="background:#28c840"></span></div>
+      <div class="snapshot-inner">
+        <table>
+          <thead><tr><th>#</th><th>Project</th><th>Theme</th><th>Status</th><th>Client problem</th></tr></thead>
+          <tbody>
+<tr><td>1</td><td><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/01-privacy-notice-rewrite">Privacy Notice Rewrite</a></td><td>Transparency</td><td>Placeholder</td><td>A privacy notice people can actually read.</td></tr>
+<tr><td>2</td><td><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/02-data-mapping-exercise">Data Mapping Exercise</a></td><td>Foundation</td><td>Placeholder</td><td>Where personal data enters, moves, rests and leaves.</td></tr>
+<tr><td>3</td><td><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/03-mock-dsar-response">Mock DSAR Response</a></td><td>Rights</td><td>Placeholder</td><td>A subject access request handled without panic.</td></tr>
+<tr><td>4</td><td><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/04-pia-dpia-template">PIA and DPIA Template</a></td><td>Risk</td><td>Placeholder</td><td>A proportionate assessment before a risky change goes live.</td></tr>
+<tr><td>5</td><td><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/05-vendor-privacy-review">Vendor Privacy Review</a></td><td>Suppliers</td><td>Placeholder</td><td>Check the processor before the contract signs you.</td></tr>
+<tr><td>6</td><td><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/06-ai-inventory-spreadsheet">AI Inventory Spreadsheet</a></td><td>AI control</td><td>Placeholder</td><td>Know every AI tool in use before it becomes shadow AI.</td></tr>
+<tr><td>7</td><td><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/07-ai-impact-assessment">AI Impact Assessment</a></td><td>AI control</td><td>Placeholder</td><td>Test benefit, harm and accountability before deployment.</td></tr>
+<tr><td>8</td><td><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/08-incident-response-playbook">Incident Response Playbook</a></td><td>Incidents</td><td>Placeholder</td><td>The first hours of an incident, owned and evidenced.</td></tr>
+<tr><td>9</td><td><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/09-cookie-audit">Cookie Audit</a></td><td>Transparency</td><td>Placeholder</td><td>Consent that matches what the website actually does.</td></tr>
+<tr><td>10</td><td><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/10-privacy-gap-analysis">Privacy Gap Analysis</a></td><td>Improvement</td><td>Placeholder</td><td>Find the gaps. Rank them. Fix the risky ones first.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Build order</h2>
+    <p class="sub">Closest to proven hands-on work first.</p>
+    <div class="note">
+      <p><strong>1. Mock DSAR Response.</strong> Closest to proven hands-on work.</p>
+      <p><strong>2. Data Mapping Exercise.</strong> Foundation for the rest.</p>
+      <p><strong>3. AI Inventory Spreadsheet.</strong> Fast value for small teams.</p>
+      <p><strong>4. Privacy Gap Analysis.</strong> Turns findings into owners and dates.</p>
+      <p><strong>5. Remaining projects in number order.</strong></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Author Ola S. British English. Source of truth lives in the <a href="https://github.com/boshmelly/Data-Portfolio">Data Portfolio repository</a>. Visitor extra. <a href="https://gitdiagram.com/boshmelly/Data-Portfolio">Visual repository map on GitDiagram</a>. Contact <a href="mailto:ola.sewe10@gmail.com">ola.sewe10@gmail.com</a>.</p>
+  </div>
+</footer>
+
+<script>
+var track=document.getElementById('track'),cards=track.children,counter=document.getElementById('counter'),dots=document.getElementById('dots');
+for(var i=0;i<cards.length;i++){(function(i){var d=document.createElement('button');d.className='dot';d.setAttribute('aria-label','Go to card '+(i+1));d.onclick=function(){cards[i].scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'})};dots.appendChild(d);})(i);}
+function current(){var best=0,bd=1e9;for(var i=0;i<cards.length;i++){var dist=Math.abs(cards[i].offsetLeft-track.scrollLeft-2);if(dist<bd){bd=dist;best=i;}}return best;}
+function sync(){var c=current();counter.textContent=(c+1)+' / '+cards.length;for(var i=0;i<dots.children.length;i++)dots.children[i].className='dot'+(i===c?' on':'');}
+track.addEventListener('scroll',function(){window.requestAnimationFrame(sync);});
+document.getElementById('prev').onclick=function(){var c=Math.max(0,current()-1);cards[c].scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});};
+document.getElementById('next').onclick=function(){var c=Math.min(cards.length-1,current()+1);cards[c].scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});};
+var btns=document.querySelectorAll('.detail-btn');
+for(var j=0;j<btns.length;j++){btns[j].onclick=function(){var p=document.getElementById(this.getAttribute('data-open'));p.open=true;p.scrollIntoView({behavior:'smooth',block:'start'});};}
+sync();
+</script>
+</body>
+</html>
