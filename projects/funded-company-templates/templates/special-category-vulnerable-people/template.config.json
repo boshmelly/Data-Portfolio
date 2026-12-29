@@ -1,0 +1,211 @@
+{
+  "slug": "special-category-vulnerable-people",
+  "cluster": "Cluster 2. 13 companies",
+  "route": "Special category and vulnerable people",
+  "title": "Special category journey. Director view",
+  "synthetic_company": "Synthetic Example Care Platform Ltd (synthetic company)",
+  "pain": "Synthetic pain. Membership, referral or programme context can reveal health, vulnerability or another special category even when no field is labelled sensitive.",
+  "why": "Thirteen of 39 funded companies handle health, children, pregnancy, SEND, biometric or care data. Directors need inference risk visible before sharing, AI use or fundraising segmentation.",
+  "problem": "Sensitive facts can be inferred from context, so ordinary sharing and access decisions create disproportionate harm and trust loss.",
+  "benefits": [
+    "Trust protected. People are not exposed by programme membership or recipient lists.",
+    "Money saved. Safer sharing defaults prevent incident response and rework.",
+    "Revenue protected. Health, education and care buyers see Article 9 control.",
+    "Risk reduced. Access, training and inference checks happen before launch."
+  ],
+  "filters": {
+    "director": "Director view",
+    "all": "All detail",
+    "pain": "Pain and consequence",
+    "evidence": "Evidence",
+    "control": "Controls"
+  },
+  "nodes": [
+    {
+      "id": "context",
+      "title": "Synthetic context reveals fact",
+      "sub": "Synthetic programme membership is sensitive",
+      "cat": "pain",
+      "x": 0,
+      "y": 120,
+      "kind": "pain",
+      "detail": {
+        "tag": "PAIN",
+        "title": "Synthetic context reveals fact",
+        "owner": "Service lead (synthetic)",
+        "purpose": "Identify inference from membership, attendance and referral.",
+        "basis": "Why it matters. Context can disclose special category data. Verify before bulk sharing, exports, AI and new access.",
+        "retention": "Synthetic review each cohort change.",
+        "evidence": "Inference map. Cohort list controls.",
+        "decision": "Director decision. Treat context as sensitive."
+      }
+    },
+    {
+      "id": "ico",
+      "title": "ICO consequence examples",
+      "sub": "YMCA and NHS Highland reprimands. TikTok \u00a312.7m",
+      "cat": "pain",
+      "x": 300,
+      "y": 120,
+      "kind": "pain",
+      "detail": {
+        "tag": "PAIN",
+        "title": "ICO consequence examples",
+        "owner": "Board (synthetic)",
+        "purpose": "Show trust and financial consequence.",
+        "basis": "Central YMCA CC disclosure inferred HIV status for 166 people. ICO considered \u00a3300,000 before reprimand. NHS Highland considered \u00a335,000. TikTok children fine \u00a312.7m. Donor loss not evidenced.",
+        "retention": "Synthetic board review quarterly.",
+        "evidence": "ICO links in README. Training log.",
+        "decision": "Director decision. Fund safer defaults."
+      }
+    },
+    {
+      "id": "basis",
+      "title": "Synthetic Article 9 gate",
+      "sub": "Synthetic basis and condition",
+      "cat": "control",
+      "x": 600,
+      "y": 0,
+      "kind": "gate",
+      "detail": {
+        "tag": "CONTROL",
+        "title": "Synthetic Article 9 gate",
+        "owner": "Privacy lead (synthetic)",
+        "purpose": "Confirm Article 6 basis plus Article 9 condition and safeguards.",
+        "basis": "DPIA support where high risk. Appropriate policy document where required.",
+        "retention": "Synthetic decision kept with record.",
+        "evidence": "Basis log. DPIA screening.",
+        "decision": "Director decision. Stop if condition unclear."
+      }
+    },
+    {
+      "id": "access",
+      "title": "Synthetic least privilege access",
+      "sub": "Synthetic named roles only",
+      "cat": "control",
+      "x": 600,
+      "y": 240,
+      "kind": "card",
+      "detail": {
+        "tag": "CONTROL",
+        "title": "Synthetic least privilege access",
+        "owner": "System owner (synthetic)",
+        "purpose": "Limit sensitive cohorts to named roles.",
+        "basis": "Need to know. Joiner, mover, leaver checks.",
+        "retention": "Synthetic access review monthly.",
+        "evidence": "Access list. Review evidence.",
+        "decision": "Director decision. Approve privileged roles."
+      }
+    },
+    {
+      "id": "share",
+      "title": "Synthetic safe sharing",
+      "sub": "Synthetic BCC, portal and export controls",
+      "cat": "evidence",
+      "x": 900,
+      "y": 0,
+      "kind": "card",
+      "detail": {
+        "tag": "EVIDENCE",
+        "title": "Synthetic safe sharing",
+        "owner": "Service lead (synthetic)",
+        "purpose": "Prevent recipient inference and oversharing.",
+        "basis": "Use safer mailing tool. Check attachments and metadata.",
+        "retention": "Synthetic sharing log.",
+        "evidence": "Sharing checklist. Training completion.",
+        "decision": "Director decision. Ban unsafe bulk routes."
+      }
+    },
+    {
+      "id": "rights",
+      "title": "Synthetic rights and safeguarding",
+      "sub": "Synthetic SAR with harm check",
+      "cat": "evidence",
+      "x": 900,
+      "y": 240,
+      "kind": "card",
+      "detail": {
+        "tag": "EVIDENCE",
+        "title": "Synthetic rights and safeguarding",
+        "owner": "Privacy lead (synthetic)",
+        "purpose": "Answer rights without exposing third parties or increasing harm.",
+        "basis": "Redaction and exemption decisions escalated.",
+        "retention": "Synthetic case retention rule.",
+        "evidence": "SAR log. Redaction record.",
+        "decision": "Director decision. Resource complex cases."
+      }
+    },
+    {
+      "id": "pack",
+      "title": "Synthetic buyer trust pack",
+      "sub": "Synthetic evidence for partners",
+      "cat": "evidence",
+      "x": 1200,
+      "y": 120,
+      "kind": "card",
+      "detail": {
+        "tag": "EVIDENCE",
+        "title": "Synthetic buyer trust pack",
+        "owner": "Privacy lead (synthetic)",
+        "purpose": "Show safeguards to care, health and education buyers.",
+        "basis": "Evidence over assertion.",
+        "retention": "Synthetic version monthly.",
+        "evidence": "Evidence index.",
+        "decision": "Director decision. Approve sharing."
+      }
+    },
+    {
+      "id": "board",
+      "title": "Synthetic board decision",
+      "sub": "Synthetic launch, condition or stop",
+      "cat": "director",
+      "x": 1500,
+      "y": 120,
+      "kind": "gate",
+      "detail": {
+        "tag": "DIRECTOR",
+        "title": "Synthetic board decision",
+        "owner": "Board (synthetic)",
+        "purpose": "Decide launch from residual harm.",
+        "basis": "Director owns residual risk.",
+        "retention": "Synthetic minute retained.",
+        "evidence": "Board page. Actions.",
+        "decision": "Director decision. Launch only with safeguards."
+      }
+    }
+  ],
+  "edges": [
+    [
+      "context",
+      "ico"
+    ],
+    [
+      "ico",
+      "basis"
+    ],
+    [
+      "basis",
+      "access"
+    ],
+    [
+      "access",
+      "share"
+    ],
+    [
+      "access",
+      "rights"
+    ],
+    [
+      "share",
+      "pack"
+    ],
+    [
+      "rights",
+      "pack"
+    ],
+    [
+      "pack",
+      "board"
+    ]
+  ]
+}

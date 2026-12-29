@@ -1,0 +1,211 @@
+{
+  "slug": "privacy-notice-owner-transparency",
+  "cluster": "Cluster 3. 12 companies",
+  "route": "Privacy notice, owner and transparency",
+  "title": "Privacy notice owner journey. Director view",
+  "synthetic_company": "Synthetic Example Consumer App Ltd (synthetic company)",
+  "pain": "Synthetic pain. The notice is missing, thin, stale or conflicting and no named owner reconciles it to real purposes, processors, transfers and retention.",
+  "why": "Twelve of 39 funded companies show this pattern. The notice is the public proof layer buyers, users, donors and sponsors check first.",
+  "problem": "Public transparency drifts from real processing because no owner triggers updates when suppliers, AI features, purposes or retention change.",
+  "benefits": [
+    "Revenue protected. Diligence starts with a credible public notice.",
+    "Money saved. One owner prevents repeated legal and sales rework.",
+    "Trust protected. Users see purposes, recipients, transfers, retention and rights clearly.",
+    "Risk reduced. Change triggers update the notice before launch."
+  ],
+  "filters": {
+    "director": "Director view",
+    "all": "All detail",
+    "pain": "Pain and consequence",
+    "evidence": "Evidence",
+    "control": "Controls"
+  },
+  "nodes": [
+    {
+      "id": "drift",
+      "title": "Synthetic notice drift",
+      "sub": "Synthetic stale or conflicting notice",
+      "cat": "pain",
+      "x": 0,
+      "y": 120,
+      "kind": "pain",
+      "detail": {
+        "tag": "PAIN",
+        "title": "Synthetic notice drift",
+        "owner": "Unassigned (synthetic gap)",
+        "purpose": "Show public promise no longer matches processing.",
+        "basis": "Why it matters. Transparency is fairness evidence. Verify on supplier, AI, purpose, basis, transfer or retention change.",
+        "retention": "Synthetic review monthly.",
+        "evidence": "Notice audit. ROPA cross-check.",
+        "decision": "Director decision. Name owner now."
+      }
+    },
+    {
+      "id": "ico",
+      "title": "ICO consequence examples",
+      "sub": "Experian enforcement. Grindr and Covid app reprimands",
+      "cat": "pain",
+      "x": 300,
+      "y": 120,
+      "kind": "pain",
+      "detail": {
+        "tag": "PAIN",
+        "title": "ICO consequence examples",
+        "owner": "Board (synthetic)",
+        "purpose": "Make regulatory and trust consequence visible.",
+        "basis": "Experian invisible processing enforcement. Grindr reprimand for unclear sharing. Scottish Government and NHS NSS reprimand for inaccessible Covid app notice. Sponsor loss not evidenced.",
+        "retention": "Synthetic board review quarterly.",
+        "evidence": "ICO links in README.",
+        "decision": "Director decision. Fund owner and rebuild."
+      }
+    },
+    {
+      "id": "owner",
+      "title": "Synthetic named owner",
+      "sub": "Synthetic accountability route",
+      "cat": "control",
+      "x": 600,
+      "y": 0,
+      "kind": "gate",
+      "detail": {
+        "tag": "CONTROL",
+        "title": "Synthetic named owner",
+        "owner": "Privacy owner (synthetic)",
+        "purpose": "Own version, approval and change triggers.",
+        "basis": "Owner reconciles notice to ROPA.",
+        "retention": "Synthetic owner review monthly.",
+        "evidence": "Owner log. Version history.",
+        "decision": "Director decision. Appoint owner."
+      }
+    },
+    {
+      "id": "map",
+      "title": "Synthetic processing map",
+      "sub": "Synthetic purpose, recipient, country",
+      "cat": "control",
+      "x": 600,
+      "y": 240,
+      "kind": "card",
+      "detail": {
+        "tag": "CONTROL",
+        "title": "Synthetic processing map",
+        "owner": "Privacy owner (synthetic)",
+        "purpose": "Map real flows before rewriting words.",
+        "basis": "Purpose, basis, recipients, transfers and retention per flow.",
+        "retention": "Synthetic map review on change.",
+        "evidence": "Data map. ROPA.",
+        "decision": "Director decision. Confirm owners."
+      }
+    },
+    {
+      "id": "notice",
+      "title": "Synthetic layered notices",
+      "sub": "Synthetic website, product, applicant, partner",
+      "cat": "evidence",
+      "x": 900,
+      "y": 0,
+      "kind": "card",
+      "detail": {
+        "tag": "EVIDENCE",
+        "title": "Synthetic layered notices",
+        "owner": "Privacy owner (synthetic)",
+        "purpose": "Write plain layered notices for each audience.",
+        "basis": "Article 12 to 14 information. Rights and complaint route.",
+        "retention": "Synthetic version retained.",
+        "evidence": "Published notices. Approval date.",
+        "decision": "Director decision. Approve publish."
+      }
+    },
+    {
+      "id": "rights",
+      "title": "Synthetic rights route",
+      "sub": "Synthetic SAR and complaint clock",
+      "cat": "evidence",
+      "x": 900,
+      "y": 240,
+      "kind": "card",
+      "detail": {
+        "tag": "EVIDENCE",
+        "title": "Synthetic rights route",
+        "owner": "Privacy owner (synthetic)",
+        "purpose": "Make rights contact and deadline work in practice.",
+        "basis": "Identity check proportionate. One month clock.",
+        "retention": "Synthetic case retention rule.",
+        "evidence": "Rights log. Response templates.",
+        "decision": "Director decision. Resource route."
+      }
+    },
+    {
+      "id": "pack",
+      "title": "Synthetic diligence pack",
+      "sub": "Synthetic notice plus evidence index",
+      "cat": "evidence",
+      "x": 1200,
+      "y": 120,
+      "kind": "card",
+      "detail": {
+        "tag": "EVIDENCE",
+        "title": "Synthetic diligence pack",
+        "owner": "Privacy owner (synthetic)",
+        "purpose": "Give buyers and sponsors one consistent route.",
+        "basis": "Share evidence. Never raw personal data.",
+        "retention": "Synthetic version monthly.",
+        "evidence": "Evidence index.",
+        "decision": "Director decision. Approve sharing."
+      }
+    },
+    {
+      "id": "board",
+      "title": "Synthetic board decision",
+      "sub": "Synthetic publish, condition or stop",
+      "cat": "director",
+      "x": 1500,
+      "y": 120,
+      "kind": "gate",
+      "detail": {
+        "tag": "DIRECTOR",
+        "title": "Synthetic board decision",
+        "owner": "Board (synthetic)",
+        "purpose": "Decide launch from transparency evidence.",
+        "basis": "Director owns residual risk.",
+        "retention": "Synthetic minute retained.",
+        "evidence": "Board page. Actions.",
+        "decision": "Director decision. Publish only when reconciled."
+      }
+    }
+  ],
+  "edges": [
+    [
+      "drift",
+      "ico"
+    ],
+    [
+      "ico",
+      "owner"
+    ],
+    [
+      "owner",
+      "map"
+    ],
+    [
+      "map",
+      "notice"
+    ],
+    [
+      "map",
+      "rights"
+    ],
+    [
+      "notice",
+      "pack"
+    ],
+    [
+      "rights",
+      "pack"
+    ],
+    [
+      "pack",
+      "board"
+    ]
+  ]
+}
