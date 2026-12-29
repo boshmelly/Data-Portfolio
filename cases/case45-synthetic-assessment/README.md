@@ -12,6 +12,12 @@ Case45 announced more than $8 million funding on 17 December 2026. It describes 
 
 AI inventory plus NIST AI RMF risk assessment. Reason. A London and Houston health AI model needs a named owner for data route, access, retention, patient rights and model change before partner due diligence.
 
+## Option 1 build selected
+
+[Data mapping, ROPA and London to Houston transfer register](option-1-data-mapping-ropa-transfer-register/README.md)
+
+This synthetic build contains a data map, ROPA register, transfer register, controls and evidence checklist, and a fictional value test. React Flow Option 2 selected. [Open the interactive synthetic ROPA journey](https://boshmelly.github.io/Data-Portfolio/case45-ropa-journey/).
+
 ## Fictional worked figures
 
 | Measure | Fictional figure | Meaning |
@@ -43,3 +49,32 @@ Approve with conditions for a synthetic pilot. Reject live patient use in this p
 - [Decision record](../../projects/ai-governance-five-documents/04-decision-record.md)
 - [Monitoring plan](../../projects/ai-governance-five-documents/05-monitoring-plan.md)
 - [GitDiagram map](https://gitdiagram.com/boshmelly/Data-Portfolio)
+
+
+## README standard applied
+
+### Problem solved at the end
+
+A director, partner or diligence reviewer can follow one synthetic oncology data journey from partner intake to London controls, Houston transfer, model inference, result release, rights handling, retention and deletion.
+
+### Synthetic information
+
+Public facts are limited to the London headquarters, Houston laboratory, precision oncology purpose and funding announcement. Workflows, systems, owners, volumes, retention periods, controls and figures are invented and labelled synthetic or fictional.
+
+### Why this was built
+
+Newly funded health AI companies face repeated partner diligence. A clear ROPA journey turns scattered privacy questions into one evidence route.
+
+### Business benefits
+
+- Faster partner and investor diligence.
+- Fewer repeated evidence requests.
+- Clearer ownership for health data and transfers.
+- Lower risk of unlawful transfer, over-retention or missed rights deadlines.
+- Stronger trust before enterprise sales.
+- A reusable structure for privacy notices, DPIA screening, SAR handling and AI governance.
+
+
+## Final section. Problem solved
+
+The synthetic build solves scattered diligence evidence. It gives one clear ROPA journey, named ownership, transfer controls, rights routing, retention rules and business benefits without using real personal data or claiming internal Case45 facts.

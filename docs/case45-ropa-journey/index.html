@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Case45 synthetic ROPA journey | Data Portfolio</title>
+<meta name="description" content="Synthetic React Flow data mapping and ROPA journey. Public facts only. Invented flows labelled synthetic.">
+<link rel="stylesheet" href="https://esm.sh/@xyflow/react@12.3.6/dist/style.css">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#07111f;color:#eef4ff}
+header{padding:22px 28px 10px}h1{margin:0 0 8px;font-size:clamp(26px,4vw,44px)}p{line-height:1.55}.sub{max-width:980px;color:#c7d5ea}
+.badge{display:inline-block;padding:5px 10px;border:1px solid #f5c542;color:#ffe08a;border-radius:999px;font-weight:700;font-size:13px}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;padding:12px 28px}.toolbar button{background:#12233d;color:#fff;border:1px solid #33527d;border-radius:999px;padding:9px 14px;cursor:pointer;font-weight:650}
+.toolbar button.active{background:#f5c542;color:#111;border-color:#f5c542}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:14px;padding:0 18px 18px}.flow{height:72vh;min-height:560px;background:#0b1830;border:1px solid #244166;border-radius:18px;overflow:hidden}
+.panel{background:#0d1c34;border:1px solid #244166;border-radius:18px;padding:20px;overflow:auto;max-height:72vh}.panel h2{margin-top:0}.panel dt{font-weight:800;color:#ffe08a;margin-top:14px}.panel dd{margin:4px 0 0;color:#dbe7f7;line-height:1.5}
+.card{background:#fff;color:#10203a;border:2px solid #7fb0ff;border-radius:14px;padding:12px 14px;width:230px;box-shadow:0 10px 28px rgba(0,0,0,.28)}
+.card b{display:block;font-size:16px;line-height:1.25}.card span{display:block;margin-top:6px;font-size:13px;line-height:1.35;color:#405672}.tag{display:inline-block!important;background:#e8f0ff;border-radius:999px;padding:3px 8px;font-weight:750;color:#174a8b!important}
+.zone{background:rgba(38,92,160,.13);border:2px dashed #4d7fb8;border-radius:20px;width:100%;height:100%;padding:14px;color:#bcd7ff;font-weight:850;letter-spacing:.04em}
+.pain{border-color:#f5c542;background:#fff8df}.gate{border-color:#ff8a65;background:#fff1ec}
+footer{padding:0 28px 28px;color:#c7d5ea}a{color:#8fc1ff}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.flow{height:62vh}.panel{max-height:none}}
+</style></head><body>
+<header><span class="badge">SYNTHETIC PORTFOLIO PREVIEW</span><h1>Case45 ROPA journey</h1>
+<p class="sub">London to Houston data mapping, ROPA and transfer controls. Public facts only. Every workflow, system, owner, retention period and figure is invented and labelled synthetic. This is not work for Case45 and not an audit.</p>
+<p class="sub"><strong>Biggest public pain point:</strong> no UK-compliant privacy policy or subsequent privacy notices were found on the public website during review. That does not prove internal notices do not exist. It does create a partner diligence and trust gap.</p></header>
+<div id="root"></div>
+<footer>Problem solved at the end: one clickable evidence journey from source to retention and deletion. Benefits: faster diligence, fewer repeated questions, clearer ownership, safer transfers, stronger partner trust. <a href="https://github.com/boshmelly/Data-Portfolio/tree/main/cases/case45-synthetic-assessment/option-1-data-mapping-ropa-transfer-register">Read the synthetic registers</a>.</footer>
+<script type="importmap">{"imports":{"react":"https://esm.sh/react@18.3.1","react-dom":"https://esm.sh/react-dom@18.3.1","react-dom/client":"https://esm.sh/react-dom@18.3.1/client","@xyflow/react":"https://esm.sh/@xyflow/react@12.3.6?deps=react@18.3.1,react-dom@18.3.1"}}</script>
+<script type="module">
+import React,{useMemo,useState} from 'react';
+import {createRoot} from 'react-dom/client';
+import {ReactFlow,Background,Controls,MiniMap,Handle,Position} from '@xyflow/react';
+const h=React.createElement;
+const details={
+ partner:{title:'Synthetic partner intake',tag:'ROPA-001',owner:'Head of Data Governance (synthetic)',purpose:'Receive coded oncology analysis requests.',basis:'Article 6 and Article 9 conditions to confirm by role and purpose.',retention:'Delete intake package 90 days after case closure in synthetic example.',evidence:'Role assessment, partner contract, intake form, access log.'},
+ london:{title:'Synthetic London intake gateway',tag:'London zone',owner:'Data Protection Lead (synthetic)',purpose:'Check controller or processor role, minimisation and lawful basis before analysis.',basis:'Health data needs Article 6 basis plus Article 9 condition.',retention:'Working copy controlled by ROPA retention rule.',evidence:'Intake checklist, minimisation test, audit log.'},
+ research:{title:'Synthetic UK research workspace',tag:'ROPA-002',owner:'Research Data Lead (synthetic)',purpose:'Validate model performance on coded research records.',basis:'Research condition to confirm with safeguards and appropriate policy document.',retention:'Review every 12 months. Delete at study end plus 24 months in synthetic example.',evidence:'DPIA screening, data sharing agreement, anonymity test.'},
+ gate:{title:'Synthetic transfer gate',tag:'TR-001',owner:'Data Protection Lead (synthetic)',purpose:'Approve minimum coded package from London to Houston.',basis:'UK-US data bridge only if eligible and certified. Otherwise IDTA or UK addendum plus transfer risk assessment.',retention:'Delete Houston working copy 30 days after result acceptance in synthetic example.',evidence:'Transfer register, contract, certification check or IDTA, transfer risk assessment.'},
+ houston:{title:'Synthetic Houston laboratory workspace',tag:'ROPA-003',owner:'Laboratory owner (synthetic)',purpose:'Coded laboratory analysis with named users and no bulk download.',basis:'Depends on underlying health care or research purpose.',retention:'30 days after result acceptance in synthetic example.',evidence:'Access list, checksum, audit log, deletion confirmation.'},
+ model:{title:'Synthetic model inference',tag:'ROPA-004',owner:'AI Product Lead (synthetic)',purpose:'Generate prediction output with human oversight. Inference only unless training is separately approved.',basis:'Customer or research purpose decides lawful basis and Article 9 condition.',retention:'Inference log 24 months in synthetic example.',evidence:'Model card, validation evidence, drift and override log.'},
+ result:{title:'Synthetic result release',tag:'TR-002',owner:'Authorised reviewer (synthetic)',purpose:'Return result only to authorised recipient through secure route.',basis:'Role and recipient authority confirmed before release.',retention:'Result record under ROPA-004 synthetic retention.',evidence:'Release log, recipient verification, quality sign-off.'},
+ rights:{title:'Synthetic rights and SAR route',tag:'ROPA-008',owner:'Data Protection Lead (synthetic)',purpose:'Route SAR and rights requests across London and Houston search queues.',basis:'Legal obligation and legitimate interests. Special-category condition identified where needed.',retention:'Case file 6 years after closure in synthetic example.',evidence:'Case log, search record, redaction record, one-month clock.'},
+ retention:{title:'Synthetic retention and deletion queue',tag:'Control',owner:'Data Governance Lead (synthetic)',purpose:'Apply retention trigger, legal hold check, deletion approval and evidence.',basis:'Storage limitation and accountability.',retention:'Rule depends on ROPA record.',evidence:'Deletion certificate, exception log, review date.'},
+ notice:{title:'Public privacy notice gap',tag:'Biggest pain',owner:'Privacy owner to name',purpose:'No UK-compliant privacy policy or subsequent notices found publicly during review.',basis:'Transparency information must match actual purposes, recipients, transfers, retention and rights.',retention:'Notice must state retention periods or criteria.',evidence:'Layered notices for website, partners, patients or participants, applicants and rights route.'}
+};
+const cats={all:'All journey',ropa:'ROPA',transfers:'Transfers',rights:'Rights and SAR',risk:'Risk and pain'};
+const nodeCat={partner:['ropa'],london:['ropa','risk'],research:['ropa'],gate:['transfers','risk'],houston:['ropa','transfers'],model:['ropa','risk'],result:['transfers'],rights:['rights','ropa'],retention:['ropa','risk'],notice:['risk','rights']};
+function Card({data}){return h('div',{className:'card '+(data.cls||'')},h(Handle,{type:'target',position:Position.Left}),h('span',{className:'tag'},data.tag),h('b',null,data.title),h('span',null,data.text),h(Handle,{type:'source',position:Position.Right}))}
+function Zone({data}){return h('div',{className:'zone'},data.label)}
+const types={card:Card,zone:Zone};
+const baseNodes=[
+ {id:'zl',type:'zone',position:{x:250,y:20},data:{label:'LONDON, UNITED KINGDOM'},style:{width:760,height:430},selectable:false,draggable:false},
+ {id:'zh',type:'zone',position:{x:1080,y:20},data:{label:'HOUSTON, UNITED STATES'},style:{width:560,height:430},selectable:false,draggable:false},
+ {id:'partner',type:'card',position:{x:0,y:170},data:{tag:'ROPA-001',title:'Partner intake',text:'Coded tissue image and limited metadata'}},
+ {id:'london',type:'card',position:{x:300,y:80},data:{tag:'LONDON',title:'Intake gateway',text:'Role, minimisation and lawful basis check'}},
+ {id:'research',type:'card',position:{x:300,y:270},data:{tag:'ROPA-002',title:'UK research workspace',text:'Coded records. Separate key holder'}},
+ {id:'notice',type:'card',position:{x:590,y:270},data:{tag:'BIGGEST PAIN',title:'Privacy notice gap',text:'No UK notice found publicly',cls:'pain'}},
+ {id:'gate',type:'card',position:{x:760,y:80},data:{tag:'TR-001',title:'Transfer gate',text:'Data bridge, IDTA or UK addendum',cls:'gate'}},
+ {id:'houston',type:'card',position:{x:1120,y:80},data:{tag:'ROPA-003',title:'Houston laboratory',text:'Minimum coded package. Named users'}},
+ {id:'model',type:'card',position:{x:1400,y:80},data:{tag:'ROPA-004',title:'Model inference',text:'Human oversight. Drift monitoring'}},
+ {id:'result',type:'card',position:{x:1400,y:270},data:{tag:'TR-002',title:'Result release',text:'Authorised recipient only'}},
+ {id:'rights',type:'card',position:{x:590,y:500},data:{tag:'ROPA-008',title:'Rights and SAR route',text:'London and Houston search queues'}},
+ {id:'retention',type:'card',position:{x:1120,y:500},data:{tag:'CONTROL',title:'Retention and deletion',text:'Trigger, approval and evidence'}}
+];
+const edges=[['partner','london'],['london','research'],['london','gate'],['gate','houston'],['houston','model'],['model','result'],['london','notice'],['rights','london'],['rights','houston'],['research','retention'],['houston','retention'],['result','retention']].map(([s,t],i)=>({id:'e'+i,source:s,target:t,animated:true,label:s==='gate'?'coded package':undefined,style:{stroke:'#8fc1ff',strokeWidth:2}}));
+function App(){
+ const [cat,setCat]=useState('all');const [sel,setSel]=useState('gate');
+ const nodes=useMemo(()=>baseNodes.map(n=>({...n,hidden:cat!=='all'&&n.type==='card'&&!nodeCat[n.id].includes(cat),style:{...n.style,opacity:sel===n.id?1:.92}})),[cat,sel]);
+ const d=details[sel];
+ return h(React.Fragment,null,
+  h('nav',{className:'toolbar','aria-label':'Journey filters'},Object.entries(cats).map(([k,v])=>h('button',{key:k,className:cat===k?'active':'',onClick:()=>setCat(k)},v))),
+  h('main',{className:'layout'},
+   h('section',{className:'flow','aria-label':'Interactive synthetic ROPA journey'},h(ReactFlow,{nodes,edges,nodeTypes:types,fitView:true,minZoom:.25,maxZoom:1.6,onNodeClick:(_,n)=>{if(details[n.id])setSel(n.id)}},h(Background,{gap:22,color:'#244166'}),h(Controls,null),h(MiniMap,{pannable:true,zoomable:true}))),
+   h('aside',{className:'panel'},h('span',{className:'badge'},d.tag),h('h2',null,d.title),h('dl',null,
+    h('dt',null,'Synthetic owner'),h('dd',null,d.owner),h('dt',null,'Purpose'),h('dd',null,d.purpose),h('dt',null,'Lawful basis and transfer test'),h('dd',null,d.basis),h('dt',null,'Retention'),h('dd',null,d.retention),h('dt',null,'Evidence to hold'),h('dd',null,d.evidence)),
+    h('p',null,'Click any card. Use filters to isolate ROPA, transfers, rights or risk.'))));
+}
+createRoot(document.getElementById('root')).render(h(App));
+</script></body></html>
