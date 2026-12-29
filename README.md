@@ -6,6 +6,18 @@ Showcasing data governance and management delivery within GDPR and EU AI Act par
 
 Six case studies. One launched each week. Each one shows a painful data problem. Each one shows the fix. Each one shows the outcome in money or percent. The stories use real published cases as market context. My own results are labelled as mine. Nothing here claims work I did not do.
 
+## Choose your path
+
+- [Data Protection](projects/data-protection/README.md). ROPA, privacy notice and breach plan placeholders.
+- [Data Governance](projects/data-governance/README.md). Ownership, quality, lineage and controls.
+- [DPIA](projects/dpia/README.md). Data Protection Impact Assessment support.
+- [FOI](projects/foi/README.md). Freedom of Information and EIR casework.
+- [SAR](projects/sar/README.md). Subject Access Request collation and redaction.
+- [AI governance five documents](projects/ai-governance-five-documents/README.md). AI inventory, NIST risk assessment, synthetic data test, decision record and monitoring plan.
+- [Case45 synthetic assessment](cases/case45-synthetic-assessment/README.md). Public information only. Every invented figure is labelled fictional.
+
+Visitor extra. [View a visual map of this repository on GitDiagram](https://gitdiagram.com/boshmelly/Data-Portfolio). GitDiagram is a third party AI service. The README and project pages stay the source of truth.
+
 ## The kitchen test
 
 Data governance is pantry management. It is ingredient standards and prep rules. AI governance is kitchen rules. It is recipes and quality checks. Governance is the rulebook and oversight. It is not the cooking itself. Bad ingredients spoil any dish.
@@ -25,7 +37,9 @@ Ten practical project placeholders for small teams. Privacy notice rewrite. Data
 
 Visual cards. [Open the shareable visual cards page](https://boshmelly.github.io/Data-Portfolio/). One card per project. Full detail behind every card. This is the link to share on LinkedIn.
 
-Visitor extra. [View a visual map of this repository on GitDiagram](https://gitdiagram.com/boshmelly/Data-Portfolio). GitDiagram is a third party AI service. The README and project pages stay the source of truth.
+## Truth boundaries
+
+Hands-on work is labelled hands-on. Templates and fictional exercises are labelled portfolio practice. I do not claim AIGP, ISO/IEC 42001 or ISO Lead Auditor certification. ROPA, privacy notices and breach handling are shown as structured portfolio practice, not past hands-on delivery. DPIA is support level.
 
 ## My record
 
