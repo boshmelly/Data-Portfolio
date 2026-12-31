@@ -12,8 +12,8 @@ A tool that promises fewer missed appointments is easy to adopt. Fewer practices
 
 ## What is in this pack
 
-- [DPIA example: AI appointment reminders](dpia-ai-appointment-reminders.md). Screening, necessity, proportionality, data flows, risks, safeguards, residual risk and sign off.
-- [Data protection pack](../data-protection/README.md). The ROPA (activity A2) and the privacy notice cover this tool.
+- [DPIA example: AI appointment reminders](DPIA-Synthetic-AI-Reminders-Assessment.md). Screening, necessity, proportionality, data flows, risks, safeguards, residual risk and sign off.
+- [Data protection pack](../data-protection/Data-Protection-Synthetic-README.md). The ROPA (activity A2) and the privacy notice cover this tool.
 
 ## Who it helps
 
@@ -55,4 +55,4 @@ A reader passes if, within 10 minutes, they can:
 
 Practices adopt AI reminder tools without screening them. This pack shows one fictional practice how to screen a tool, set conditions and record a decision before go live. The example is support level and says so.
 
-[Portfolio home](../../README.md) | [GitDiagram map](https://gitdiagram.com/boshmelly/Data-Portfolio) | [Data protection pack](../data-protection/README.md)
+[Portfolio home](../../README.md) | [GitDiagram map](https://gitdiagram.com/boshmelly/Data-Portfolio) | [Data protection pack](../data-protection/Data-Protection-Synthetic-README.md)

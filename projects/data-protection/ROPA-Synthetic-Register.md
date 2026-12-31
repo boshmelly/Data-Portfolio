@@ -133,4 +133,4 @@ Six processing activities. Health data appears in three of them, so each needs a
 | CCTV legitimate interests assessment not written. Car park signs missing. | A5 | Practice Manager | 31 January 2027 |
 | Sickness notes in general staff folder | A6 | Office Manager | 15 January 2027 |
 
-[Back to the data protection pack](README.md) | [Privacy notice](privacy-notice.md) | [Breach response plan](breach-response-plan.md)
+[Back to the data protection pack](Data-Protection-Synthetic-README.md) | [Privacy notice](Privacy-Notice-Synthetic-Dental-Practice.md) | [Breach response plan](Breach-Response-Synthetic-Plan.md)

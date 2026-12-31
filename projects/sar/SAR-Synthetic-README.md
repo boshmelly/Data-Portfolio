@@ -12,9 +12,9 @@ Requests arrive by email, letter, phone and at reception. No single person owns 
 
 ## What is in this pack
 
-- [SAR procedure](sar-procedure.md). Intake, identity check, clock, search, senior review, redaction, quality check and send.
-- [Template letters](sar-template-letters.md). Acknowledgement, identity request, extension, response pack cover and partial disclosure or refusal for senior approval.
-- [Data protection pack](../data-protection/README.md). The ROPA shows which systems to search.
+- [SAR procedure](SAR-Synthetic-Procedure.md). Intake, identity check, clock, search, senior review, redaction, quality check and send.
+- [Template letters](SAR-Synthetic-Template-Letters.md). Acknowledgement, identity request, extension, response pack cover and partial disclosure or refusal for senior approval.
+- [Data protection pack](../data-protection/Data-Protection-Synthetic-README.md). The ROPA shows which systems to search.
 
 ## Who it helps
 
@@ -58,4 +58,4 @@ A reader passes if, within 10 minutes, they can:
 
 Subject access requests go unlogged, late or unredacted in small practices. This pack gives one fictional practice a procedure with a clock, named owners and letter templates. It shows the request handled from receipt to send.
 
-[Portfolio home](../../README.md) | [GitDiagram map](https://gitdiagram.com/boshmelly/Data-Portfolio) | [Data protection pack](../data-protection/README.md)
+[Portfolio home](../../README.md) | [GitDiagram map](https://gitdiagram.com/boshmelly/Data-Portfolio) | [Data protection pack](../data-protection/Data-Protection-Synthetic-README.md)

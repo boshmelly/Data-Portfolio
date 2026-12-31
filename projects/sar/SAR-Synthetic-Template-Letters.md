@@ -76,4 +76,4 @@ Yours sincerely,
 
 Practice Owner (role), Larkfield Dental Practice Ltd (synthetic)
 
-[Back to the SAR README](README.md) | [SAR procedure](sar-procedure.md)
+[Back to the SAR README](SAR-Synthetic-README.md) | [SAR procedure](SAR-Synthetic-Procedure.md)

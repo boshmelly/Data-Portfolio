@@ -12,11 +12,11 @@ This pack gives one fictional practice a working set of documents. Each piece an
 
 | Step | Piece | Question it answers | File |
 |---|---|---|---|
-| 1 | Record of processing (ROPA) | What data do we hold, why, and who sees it? | [ropa.md](ropa.md) |
-| 2 | Privacy notice | What do we tell patients and staff? | [privacy-notice.md](privacy-notice.md) |
-| 3 | DPIA for an AI reminder tool (support level) | Is the new tool safe to switch on? | [DPIA README](../dpia/README.md) and [DPIA example](../dpia/dpia-ai-appointment-reminders.md) |
-| 4 | Breach response plan | What do we do in the first hour and within 72 hours? | [breach-response-plan.md](breach-response-plan.md) |
-| 5 | Subject access request (SAR) procedure and template letters | How do we answer a request within the deadline? | [SAR README](../sar/README.md), [procedure](../sar/sar-procedure.md) and [letters](../sar/sar-template-letters.md) |
+| 1 | Record of processing (ROPA) | What data do we hold, why, and who sees it? | [ROPA-Synthetic-Register.md](ROPA-Synthetic-Register.md) |
+| 2 | Privacy notice | What do we tell patients and staff? | [Privacy-Notice-Synthetic-Dental-Practice.md](Privacy-Notice-Synthetic-Dental-Practice.md) |
+| 3 | DPIA for an AI reminder tool (support level) | Is the new tool safe to switch on? | [DPIA README](../dpia/DPIA-Synthetic-README.md) and [DPIA example](../dpia/DPIA-Synthetic-AI-Reminders-Assessment.md) |
+| 4 | Breach response plan | What do we do in the first hour and within 72 hours? | [Breach-Response-Synthetic-Plan.md](Breach-Response-Synthetic-Plan.md) |
+| 5 | Subject access request (SAR) procedure and template letters | How do we answer a request within the deadline? | [SAR README](../sar/SAR-Synthetic-README.md), [procedure](../sar/SAR-Synthetic-Procedure.md) and [letters](../sar/SAR-Synthetic-Template-Letters.md) |
 
 Use them in this order. The ROPA lists every data flow. The privacy notice, the DPIA, the breach plan and the SAR procedure all rely on it. Build the ROPA first.
 

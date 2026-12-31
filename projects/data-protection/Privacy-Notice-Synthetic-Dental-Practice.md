@@ -102,4 +102,4 @@ Please contact us first, so we can put things right. You can also complain to th
 
 We review this notice every 6 months and after any new tool goes live. Next review: 30 June 2027 (synthetic date).
 
-[Back to the data protection pack](README.md) | [ROPA](ropa.md)
+[Back to the data protection pack](Data-Protection-Synthetic-README.md) | [ROPA](ROPA-Synthetic-Register.md)

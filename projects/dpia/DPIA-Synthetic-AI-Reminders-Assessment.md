@@ -104,4 +104,4 @@ Signed off by: Practice Owner (role) and Clinical Director (role). Synthetic sig
 
 Next review: 30 June 2027 (synthetic date), or sooner if the tool changes.
 
-[Back to the DPIA support README](README.md) | [Data protection pack](../data-protection/README.md) | [ROPA](../data-protection/ropa.md)
+[Back to the DPIA support README](DPIA-Synthetic-README.md) | [Data protection pack](../data-protection/Data-Protection-Synthetic-README.md) | [ROPA](../data-protection/ROPA-Synthetic-Register.md)

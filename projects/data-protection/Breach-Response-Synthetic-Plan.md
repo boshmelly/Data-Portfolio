@@ -116,4 +116,4 @@ Scenario: on 14 March 2027 (synthetic date), reception sends a reminder list by 
 
 The ICO report deadline for this example is 17 March 2027, 09:10 (synthetic). The report went in with more than 40 hours to spare.
 
-[Back to the data protection pack](README.md) | [ROPA](ropa.md) | [Privacy notice](privacy-notice.md)
+[Back to the data protection pack](Data-Protection-Synthetic-README.md) | [ROPA](ROPA-Synthetic-Register.md) | [Privacy notice](Privacy-Notice-Synthetic-Dental-Practice.md)

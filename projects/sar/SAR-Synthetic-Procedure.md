@@ -68,4 +68,4 @@ Send the pack by secure link or in person. Do not send by unencrypted email.
 
 Record the send date, the method and the second person sign off. Close the request only after the send record exists.
 
-[Back to the SAR README](README.md) | [Template letters](sar-template-letters.md) | [Data protection pack](../data-protection/README.md)
+[Back to the SAR README](SAR-Synthetic-README.md) | [Template letters](SAR-Synthetic-Template-Letters.md) | [Data protection pack](../data-protection/Data-Protection-Synthetic-README.md)
