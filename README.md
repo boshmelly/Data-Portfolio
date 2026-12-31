@@ -47,4 +47,4 @@ I migrated 78,000 records with 95% adoption. Data completeness rose by 30%. Data
 
 ## Author
 
-Ola S. Data and AI governance professional. Contact: [GitHub profile](https://github.com/boshmelly). Email is removed from this public file.
+Ola David. Data and AI governance professional. Contact: [GitHub profile](https://github.com/boshmelly). Email is removed from this public file.
