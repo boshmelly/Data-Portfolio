@@ -8,11 +8,11 @@ Six case studies. One launched each week. Each one shows a painful data problem.
 
 ## Choose your path
 
-- [Data Protection](projects/data-protection/README.md). ROPA, privacy notice and breach plan placeholders.
+- [Data Protection](projects/data-protection/README.md). ROPA, privacy notice and breach response plan for one synthetic dental practice.
 - [Data Governance](projects/data-governance/README.md). Ownership, quality, lineage and controls.
-- [DPIA](projects/dpia/README.md). Data Protection Impact Assessment support.
+- [DPIA](projects/dpia/README.md). Data Protection Impact Assessment support, with a worked AI reminders example. Support level.
 - [FOI](projects/foi/README.md). Freedom of Information and EIR casework.
-- [SAR](projects/sar/README.md). Subject Access Request collation and redaction.
+- [SAR](projects/sar/README.md). Subject Access Request procedure and template letters, built on hands-on collation and redaction.
 - [AI governance five documents](projects/ai-governance-five-documents/README.md). AI inventory, NIST risk assessment, synthetic data test, decision record and monitoring plan.
 - [Case45 synthetic assessment](cases/case45-synthetic-assessment/README.md). Public information only. Every invented figure is labelled fictional.
 
