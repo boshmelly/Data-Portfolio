@@ -6,10 +6,15 @@ Showcasing data governance and management delivery within GDPR and EU AI Act par
 
 Six case studies. One launched each week. Each one shows a painful data problem. Each one shows the fix. Each one shows the outcome in money or percent. The stories use real published cases as market context. My own results are labelled as mine. Nothing here claims work I did not do.
 
-## Choose your path
+## What problem brought you here?
 
-- [Data Protection](projects/data-protection/README.md). ROPA, privacy notice and breach plan placeholders.
-- [Data Governance](projects/data-governance/README.md). Ownership, quality, lineage and controls.
+Records people can defend. Data protection first. Data governance second.
+
+- **Door 1. [Data Protection](projects/data-protection/README.md).** I handle personal data, requests, notices or risk. SAR, FOI, EIR and LIA. Lawful use people can explain.
+- **Door 2. [Data Governance](projects/data-governance/README.md).** My data is messy, duplicated or nobody owns it. Ownership, quality and retention. Owned, accurate, fit to use.
+- Not sure? [See all ten projects](https://boshmelly.github.io/Data-Portfolio/#projects).
+
+## Choose your path
 - [DPIA](projects/dpia/README.md). Data Protection Impact Assessment support.
 - [FOI](projects/foi/README.md). Freedom of Information and EIR casework.
 - [SAR](projects/sar/README.md). Subject Access Request collation and redaction.
