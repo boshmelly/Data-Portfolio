@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy and AI Governance Projects. Ola S.</title>
+<title>Privacy and AI Governance Projects. Ola David.</title>
 <meta name="description" content="Ten practical privacy and AI governance projects for small teams. Visual story cards first. Full detail behind every card.">
-<meta property="og:title" content="Privacy and AI Governance Projects. Ola S.">
+<meta property="og:title" content="Privacy and AI Governance Projects. Ola David.">
 <meta property="og:description" content="Ten practical projects for small teams that need privacy and AI control they can run. Cards first. Detail behind every card.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://boshmelly.github.io/Data-Portfolio/">
@@ -61,15 +61,42 @@ tr:last-child td{border-bottom:0}
 .note strong{color:var(--ink)}
 footer{padding:44px 0 56px;color:var(--muted);font-size:.95rem}
 @media (max-width:560px){.ptag{display:none}}
+.hero3d{perspective:900px;height:200px;margin:58px 0 0;display:flex;justify-content:center;align-items:center}
+.stack{position:relative;width:220px;height:150px;transform-style:preserve-3d;animation:spin3d 16s ease-in-out infinite}
+.sheet{position:absolute;inset:0;border-radius:14px;border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.14);display:flex;align-items:flex-end;padding:10px 12px;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.25);animation:bob 4s ease-in-out infinite}
+.sheet:nth-child(1){transform:translateZ(0)}
+.sheet:nth-child(2){transform:translateZ(-26px) translate(18px,-12px);animation-delay:-.8s}
+.sheet:nth-child(3){transform:translateZ(-52px) translate(36px,-24px);animation-delay:-1.6s}
+.sheet:nth-child(4){transform:translateZ(-78px) translate(54px,-36px);animation-delay:-2.4s}
+.sheet:nth-child(5){transform:translateZ(-104px) translate(72px,-48px);animation-delay:-3.2s}
+@keyframes spin3d{0%,100%{transform:rotateX(-16deg) rotateY(-22deg)}50%{transform:rotateX(-10deg) rotateY(22deg)}}
+@keyframes bob{0%,100%{filter:brightness(1)}50%{filter:brightness(1.25)}}
+@media (prefers-reduced-motion: reduce){.stack,.sheet{animation:none}}
+.hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px;align-items:center}
+.hero-visual{position:relative;height:420px}
+.hero-visual .hero3d{position:absolute;inset:0;margin:0;height:auto;transform:translate(-105px,40px);opacity:.8}
+.avatar{position:absolute;left:50%;bottom:12px;height:400px;width:auto;margin-left:-80px;animation:float 5s ease-in-out infinite;filter:drop-shadow(0 12px 18px rgba(0,0,0,.35))}
+.avatar-shadow{position:absolute;left:50%;bottom:0;width:190px;height:22px;margin-left:-75px;border-radius:50%;background:rgba(0,0,0,.35);filter:blur(6px);animation:breathe 5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-.6deg)}50%{transform:translateY(-12px) rotate(.6deg)}}
+@keyframes breathe{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.86);opacity:.65}}
+@media (max-width:760px){.hero{grid-template-columns:1fr}.hero-visual{height:340px}.hero-visual .hero3d{transform:translate(-70px,30px) scale(.85)}.avatar{height:320px;margin-left:-65px}}
+@media (prefers-reduced-motion: reduce){.avatar,.avatar-shadow{animation:none}}
 </style>
 </head>
 <body>
 <header>
-  <div class="wrap">
-    <p class="eyebrow">Data Portfolio. Ola S.</p>
+  <div class="wrap hero">
+    <div class="hero-text">
+    <p class="eyebrow">Data Portfolio. Ola David.</p>
     <h1>Privacy and AI control small teams can run.</h1>
     <p class="lede">Ten practical projects. Each card tells the story in seconds. The full detail sits behind every card. Nothing here claims work that was not done.</p>
     <p class="meta">Placeholder means planned. Sample or mock means fictional worked example. Real experience is labelled where it is hands-on.</p>
+    </div>
+    <div class="hero-visual">
+      <div class="hero3d" aria-hidden="true"><div class="stack"><div class="sheet">ROPA</div><div class="sheet">Notice</div><div class="sheet">DPIA</div><div class="sheet">Breach</div><div class="sheet">SAR</div></div></div>
+      <div class="avatar-shadow" aria-hidden="true"></div>
+      <img class="avatar" src="avatar-privacy-guardian.png" width="262" height="720" alt="Caricature of Ola David holding a privacy shield with a padlock">
+    </div>
   </div>
 </header>
 
@@ -178,8 +205,8 @@ footer{padding:44px 0 56px;color:var(--muted);font-size:.95rem}
         <div class="panel-body">
           <p><strong>What will be built.</strong> Plain English structure, lawful basis, retention, rights route and contact route.</p>
           <p><strong>How it will be judged.</strong> A manager can explain the decision in plain English. Every action has a named owner and a due date. Evidence sits with the decision, not scattered across inboxes. Limits are stated plainly. No inflated claim.</p>
-          <p><strong>Truth boundary.</strong> Placeholder. Sample exercise. Not a live client notice. Fictional examples are labelled fictional. Real experience is only claimed where it is hands-on and evidenced.</p>
-          <p><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/01-privacy-notice-rewrite">Read the full project page on GitHub</a></p>
+          <p><strong>Truth boundary.</strong> Portfolio practice. Synthetic dental practice and fictional data. Not a live client notice. Fictional examples are labelled fictional. Real experience is only claimed where it is hands-on and evidenced.</p>
+          <p><a href="https://github.com/boshmelly/Data-Portfolio/blob/main/projects/data-protection/Privacy-Notice-Synthetic-Dental-Practice.md">Read the full project page on GitHub</a></p>
         </div>
       </details>
       <details class="panel" id="detail-2" style="--h:210">
@@ -196,8 +223,8 @@ footer{padding:44px 0 56px;color:var(--muted);font-size:.95rem}
         <div class="panel-body">
           <p><strong>What will be built.</strong> Search log, redaction decisions, exemption escalation points and response letter.</p>
           <p><strong>How it will be judged.</strong> A manager can explain the decision in plain English. Every action has a named owner and a due date. Evidence sits with the decision, not scattered across inboxes. Limits are stated plainly. No inflated claim.</p>
-          <p><strong>Truth boundary.</strong> Placeholder. Mock case. Builds on hands-on SAR collation and redaction experience. Fictional examples are labelled fictional. Real experience is only claimed where it is hands-on and evidenced.</p>
-          <p><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/03-mock-dsar-response">Read the full project page on GitHub</a></p>
+          <p><strong>Truth boundary.</strong> Portfolio procedure. Synthetic requester and dates. Builds on hands-on SAR collation and redaction experience. Exemption decisions sit with a senior owner. Fictional examples are labelled fictional. Real experience is only claimed where it is hands-on and evidenced.</p>
+          <p><a href="https://github.com/boshmelly/Data-Portfolio/blob/main/projects/sar/SAR-Synthetic-Procedure.md">Read the full project page on GitHub</a></p>
         </div>
       </details>
       <details class="panel" id="detail-4" style="--h:24">
@@ -205,8 +232,8 @@ footer{padding:44px 0 56px;color:var(--muted);font-size:.95rem}
         <div class="panel-body">
           <p><strong>What will be built.</strong> Screening questions, necessity, proportionality, risks, mitigations and sign off.</p>
           <p><strong>How it will be judged.</strong> A manager can explain the decision in plain English. Every action has a named owner and a due date. Evidence sits with the decision, not scattered across inboxes. Limits are stated plainly. No inflated claim.</p>
-          <p><strong>Truth boundary.</strong> Placeholder. Template and worked example. DPIA support framing only. Fictional examples are labelled fictional. Real experience is only claimed where it is hands-on and evidenced.</p>
-          <p><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/04-pia-dpia-template">Read the full project page on GitHub</a></p>
+          <p><strong>Truth boundary.</strong> Support level portfolio practice. Not hands-on DPIA delivery. Synthetic AI reminders example. Fictional examples are labelled fictional. Real experience is only claimed where it is hands-on and evidenced.</p>
+          <p><a href="https://github.com/boshmelly/Data-Portfolio/blob/main/projects/dpia/DPIA-Synthetic-AI-Reminders-Assessment.md">Read the full project page on GitHub</a></p>
         </div>
       </details>
       <details class="panel" id="detail-5" style="--h:150">
@@ -276,10 +303,10 @@ footer{padding:44px 0 56px;color:var(--muted);font-size:.95rem}
         <table>
           <thead><tr><th>#</th><th>Project</th><th>Theme</th><th>Status</th><th>Client problem</th></tr></thead>
           <tbody>
-<tr><td>1</td><td><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/01-privacy-notice-rewrite">Privacy Notice Rewrite</a></td><td>Transparency</td><td>Placeholder</td><td>A privacy notice people can actually read.</td></tr>
+<tr><td>1</td><td><a href="https://github.com/boshmelly/Data-Portfolio/blob/main/projects/data-protection/Privacy-Notice-Synthetic-Dental-Practice.md">Privacy Notice Rewrite</a></td><td>Transparency</td><td>Portfolio pack</td><td>A privacy notice people can actually read.</td></tr>
 <tr><td>2</td><td><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/02-data-mapping-exercise">Data Mapping Exercise</a></td><td>Foundation</td><td>Placeholder</td><td>Where personal data enters, moves, rests and leaves.</td></tr>
-<tr><td>3</td><td><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/03-mock-dsar-response">Mock DSAR Response</a></td><td>Rights</td><td>Placeholder</td><td>A subject access request handled without panic.</td></tr>
-<tr><td>4</td><td><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/04-pia-dpia-template">PIA and DPIA Template</a></td><td>Risk</td><td>Placeholder</td><td>A proportionate assessment before a risky change goes live.</td></tr>
+<tr><td>3</td><td><a href="https://github.com/boshmelly/Data-Portfolio/blob/main/projects/sar/SAR-Synthetic-Procedure.md">Mock DSAR Response</a></td><td>Rights</td><td>Portfolio pack</td><td>A subject access request handled without panic.</td></tr>
+<tr><td>4</td><td><a href="https://github.com/boshmelly/Data-Portfolio/blob/main/projects/dpia/DPIA-Synthetic-AI-Reminders-Assessment.md">PIA and DPIA Template</a></td><td>Risk</td><td>Portfolio pack</td><td>A proportionate assessment before a risky change goes live.</td></tr>
 <tr><td>5</td><td><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/05-vendor-privacy-review">Vendor Privacy Review</a></td><td>Suppliers</td><td>Placeholder</td><td>Check the processor before the contract signs you.</td></tr>
 <tr><td>6</td><td><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/06-ai-inventory-spreadsheet">AI Inventory Spreadsheet</a></td><td>AI control</td><td>Placeholder</td><td>Know every AI tool in use before it becomes shadow AI.</td></tr>
 <tr><td>7</td><td><a href="https://github.com/boshmelly/Data-Portfolio/tree/main/projects/privacy-ai-governance/07-ai-impact-assessment">AI Impact Assessment</a></td><td>AI control</td><td>Placeholder</td><td>Test benefit, harm and accountability before deployment.</td></tr>
@@ -309,7 +336,7 @@ footer{padding:44px 0 56px;color:var(--muted);font-size:.95rem}
 
 <footer>
   <div class="wrap">
-    <p>Author Ola S. British English. Source of truth lives in the <a href="https://github.com/boshmelly/Data-Portfolio">Data Portfolio repository</a>. Visitor extra. <a href="https://gitdiagram.com/boshmelly/Data-Portfolio">Visual repository map on GitDiagram</a>. Contact <a href="mailto:ola.sewe10@gmail.com">ola.sewe10@gmail.com</a>.</p>
+    <p>Author Ola David. British English. Source of truth lives in the <a href="https://github.com/boshmelly/Data-Portfolio">Data Portfolio repository</a>. Visitor extra. <a href="https://gitdiagram.com/boshmelly/Data-Portfolio">Visual repository map on GitDiagram</a>. Contact <a href="mailto:ola.sewe10@gmail.com">ola.sewe10@gmail.com</a>.</p>
   </div>
 </footer>
 

@@ -77,7 +77,7 @@ Partner diligence should not restart from zero for every hospital, pharmaceutica
 - Admin reduced through one register linking purpose, basis, recipient, country, retention and evidence.
 - Better decisions through visible stop conditions before live patient use.
 
-[Back to Case45 synthetic assessment](../README.md) | [Data Protection path](../../../projects/data-protection/README.md)
+[Back to Case45 synthetic assessment](../README.md) | [Data Protection path](../../../projects/data-protection/Data-Protection-Synthetic-README.md)
 
 
 ## Final section. Problem solved
