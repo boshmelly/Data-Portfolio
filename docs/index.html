@@ -72,16 +72,31 @@ footer{padding:44px 0 56px;color:var(--muted);font-size:.95rem}
 @keyframes spin3d{0%,100%{transform:rotateX(-16deg) rotateY(-22deg)}50%{transform:rotateX(-10deg) rotateY(22deg)}}
 @keyframes bob{0%,100%{filter:brightness(1)}50%{filter:brightness(1.25)}}
 @media (prefers-reduced-motion: reduce){.stack,.sheet{animation:none}}
+.hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px;align-items:center}
+.hero-visual{position:relative;height:420px}
+.hero-visual .hero3d{position:absolute;inset:0;margin:0;height:auto;transform:translate(-105px,40px);opacity:.8}
+.avatar{position:absolute;left:50%;bottom:12px;height:400px;width:auto;margin-left:-80px;animation:float 5s ease-in-out infinite;filter:drop-shadow(0 12px 18px rgba(0,0,0,.35))}
+.avatar-shadow{position:absolute;left:50%;bottom:0;width:190px;height:22px;margin-left:-75px;border-radius:50%;background:rgba(0,0,0,.35);filter:blur(6px);animation:breathe 5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-.6deg)}50%{transform:translateY(-12px) rotate(.6deg)}}
+@keyframes breathe{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.86);opacity:.65}}
+@media (max-width:760px){.hero{grid-template-columns:1fr}.hero-visual{height:340px}.hero-visual .hero3d{transform:translate(-70px,30px) scale(.85)}.avatar{height:320px;margin-left:-65px}}
+@media (prefers-reduced-motion: reduce){.avatar,.avatar-shadow{animation:none}}
 </style>
 </head>
 <body>
 <header>
-  <div class="wrap">
+  <div class="wrap hero">
+    <div class="hero-text">
     <p class="eyebrow">Data Portfolio. Ola David.</p>
     <h1>Privacy and AI control small teams can run.</h1>
     <p class="lede">Ten practical projects. Each card tells the story in seconds. The full detail sits behind every card. Nothing here claims work that was not done.</p>
-    <div class="hero3d" aria-hidden="true"><div class="stack"><div class="sheet">ROPA</div><div class="sheet">Notice</div><div class="sheet">DPIA</div><div class="sheet">Breach</div><div class="sheet">SAR</div></div></div>
     <p class="meta">Placeholder means planned. Sample or mock means fictional worked example. Real experience is labelled where it is hands-on.</p>
+    </div>
+    <div class="hero-visual">
+      <div class="hero3d" aria-hidden="true"><div class="stack"><div class="sheet">ROPA</div><div class="sheet">Notice</div><div class="sheet">DPIA</div><div class="sheet">Breach</div><div class="sheet">SAR</div></div></div>
+      <div class="avatar-shadow" aria-hidden="true"></div>
+      <img class="avatar" src="avatar-privacy-guardian.png" width="262" height="720" alt="Caricature of Ola David holding a privacy shield with a padlock">
+    </div>
   </div>
 </header>
 
